@@ -28,14 +28,16 @@ async function main() {
         position: 'Frontend Developer',
         startDate: new Date('2022-01-01'),
         endDate: new Date('2023-06-30'),
-        description: 'Developed React applications and improved user experience.',
+        description:
+          'Developed React applications and improved user experience.',
         userId: user1.id,
       },
       {
         company: 'Startup Inc',
         position: 'Full Stack Developer',
         startDate: new Date('2023-07-01'),
-        description: 'Building scalable web applications with Next.js and Node.js.',
+        description:
+          'Building scalable web applications with Next.js and Node.js.',
         userId: user1.id,
       },
       {
@@ -43,7 +45,8 @@ async function main() {
         position: 'UI/UX Designer',
         startDate: new Date('2021-03-01'),
         endDate: new Date('2022-12-31'),
-        description: 'Created user interfaces and improved user experience for web applications.',
+        description:
+          'Created user interfaces and improved user experience for web applications.',
         userId: user2.id,
       },
     ],
@@ -79,7 +82,7 @@ main()
   .then(async () => {
     await prisma.$disconnect()
   })
-  .catch(async (e) => {
+  .catch(async e => {
     console.error(e)
     await prisma.$disconnect()
     process.exit(1)

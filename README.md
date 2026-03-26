@@ -33,12 +33,14 @@ A modern web application built with Next.js, TypeScript, PostgreSQL, and Prisma 
 ### Installation
 
 1. **Clone the repository**
+
    ```bash
    git clone <repository-url>
    cd testing-work-history
    ```
 
 2. **Install dependencies**
+
    ```bash
    npm install
    # or
@@ -48,11 +50,13 @@ A modern web application built with Next.js, TypeScript, PostgreSQL, and Prisma 
    ```
 
 3. **Set up environment variables**
+
    ```bash
    cp .env.example .env
    ```
-   
+
    Update the `.env` file with your database credentials:
+
    ```env
    DATABASE_URL="postgresql://username:password@localhost:5432/testing_work_history?schema=public"
    NEXTAUTH_URL="http://localhost:3000"
@@ -60,18 +64,20 @@ A modern web application built with Next.js, TypeScript, PostgreSQL, and Prisma 
    ```
 
 4. **Set up the database**
+
    ```bash
    # Generate Prisma client
    npm run db:generate
-   
+
    # Run database migrations
    npm run db:migrate
-   
+
    # Seed the database with sample data
    npm run db:seed
    ```
 
 5. **Start the development server**
+
    ```bash
    npm run dev
    ```

@@ -24,7 +24,7 @@ export default function RootLayout({
             </div>
           </header>
           <main className="container mx-auto px-4 py-8">{children}</main>
-          <footer className="border-t border-border bg-card mt-auto">
+          <footer className="mt-auto border-t border-border bg-card">
             <div className="container mx-auto px-4 py-4 text-center text-sm text-muted-foreground">
               © 2024 Testing Work History. Built with Next.js and TypeScript.
             </div>

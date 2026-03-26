@@ -22,27 +22,27 @@ export function ProjectCard({ project }: ProjectCardProps) {
   }
 
   return (
-    <div className="bg-card border rounded-lg p-6 hover:shadow-md transition-shadow">
-      <div className="flex items-start justify-between mb-4">
+    <div className="rounded-lg border bg-card p-6 transition-shadow hover:shadow-md">
+      <div className="mb-4 flex items-start justify-between">
         <div className="flex-1">
           <div className="flex items-start gap-3">
             <h3 className="text-lg font-semibold text-foreground">{name}</h3>
             <span
-              className={`inline-block px-2 py-1 text-xs rounded-full capitalize ${getStatusColor(
+              className={`inline-block rounded-full px-2 py-1 text-xs capitalize ${getStatusColor(
                 status
               )}`}
             >
               {status}
             </span>
           </div>
-          <p className="text-sm text-muted-foreground mt-1">
+          <p className="mt-1 text-sm text-muted-foreground">
             Created {formatDate(createdAt)}
           </p>
         </div>
       </div>
 
       {description && (
-        <p className="text-muted-foreground mb-4">{description}</p>
+        <p className="mb-4 text-muted-foreground">{description}</p>
       )}
 
       {url && (
@@ -51,7 +51,7 @@ export function ProjectCard({ project }: ProjectCardProps) {
             href={url}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center text-primary hover:underline text-sm"
+            className="inline-flex items-center text-sm text-primary hover:underline"
           >
             View Project
             <svg

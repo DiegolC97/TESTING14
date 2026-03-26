@@ -5,7 +5,7 @@ export default function ProjectsPage() {
     <div className="space-y-8">
       <div>
         <h1 className="text-3xl font-bold">Projects</h1>
-        <p className="text-muted-foreground mt-2">
+        <p className="mt-2 text-muted-foreground">
           A showcase of projects and side work.
         </p>
       </div>

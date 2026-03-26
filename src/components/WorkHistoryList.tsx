@@ -41,14 +41,11 @@ export function WorkHistoryList({ limit }: WorkHistoryListProps) {
     return (
       <div className="space-y-4">
         {Array.from({ length: limit || 3 }).map((_, i) => (
-          <div
-            key={i}
-            className="bg-card border rounded-lg p-6 animate-pulse"
-          >
-            <div className="h-4 bg-muted rounded w-1/4 mb-2"></div>
-            <div className="h-6 bg-muted rounded w-1/2 mb-4"></div>
-            <div className="h-3 bg-muted rounded w-full mb-2"></div>
-            <div className="h-3 bg-muted rounded w-3/4"></div>
+          <div key={i} className="animate-pulse rounded-lg border bg-card p-6">
+            <div className="mb-2 h-4 w-1/4 rounded bg-muted"></div>
+            <div className="mb-4 h-6 w-1/2 rounded bg-muted"></div>
+            <div className="mb-2 h-3 w-full rounded bg-muted"></div>
+            <div className="h-3 w-3/4 rounded bg-muted"></div>
           </div>
         ))}
       </div>
@@ -57,7 +54,7 @@ export function WorkHistoryList({ limit }: WorkHistoryListProps) {
 
   if (error) {
     return (
-      <div className="bg-red-50 border border-red-200 rounded-lg p-4">
+      <div className="rounded-lg border border-red-200 bg-red-50 p-4">
         <p className="text-red-800">Error: {error}</p>
       </div>
     )
@@ -65,7 +62,7 @@ export function WorkHistoryList({ limit }: WorkHistoryListProps) {
 
   if (workHistories.length === 0) {
     return (
-      <div className="text-center py-8">
+      <div className="py-8 text-center">
         <p className="text-muted-foreground">No work history found.</p>
       </div>
     )
@@ -73,7 +70,7 @@ export function WorkHistoryList({ limit }: WorkHistoryListProps) {
 
   return (
     <div className="space-y-4">
-      {workHistories.map((workHistory) => (
+      {workHistories.map(workHistory => (
         <WorkHistoryCard key={workHistory.id} workHistory={workHistory} />
       ))}
     </div>
